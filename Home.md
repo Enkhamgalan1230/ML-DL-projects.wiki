@@ -1,12 +1,12 @@
 Machine Learning Projects:
 
-Linear regression
-Logistic regression
-Decision tree
-SVM algorithm
-Naive Bayes algorithm
-KNN algorithm
-K-means
-Random forest algorithm
-Dimensionality reduction algorithms
-Gradient boosting algorithm and AdaBoosting algorithm
+* Linear regression
+* Logistic regression
+* Decision tree
+* SVM algorithm
+* Naive Bayes algorithm
+* KNN algorithm
+* K-means
+* Random forest algorithm
+* Dimensionality reduction algorithms
+* Gradient boosting algorithm and AdaBoosting algorithm
