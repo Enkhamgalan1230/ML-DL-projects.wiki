@@ -1,6 +1,6 @@
 Machine Learning Projects:
 
-* Linear regression
+* [Linear Regression](https://github.com/Enkhamgalan1230/ML-DL-projects/blob/main/Ecommerce(Linear%20Regression).ipynb)
 * Logistic regression
 * Decision tree
 * SVM algorithm
